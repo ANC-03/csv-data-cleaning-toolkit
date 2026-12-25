@@ -56,12 +56,14 @@ python main.py --help
 
 ## Project Structure
 
+```text
 csv-data-cleaning-toolkit/
-main.py
-lab_data.csv
-inventory.csv
-invalid.csv
-README.md
+    main.py
+    lab_data.csv
+    inventory.csv
+    invalid.csv
+    README.md
+```
 
 ## Libraries Used
 
